@@ -23,4 +23,5 @@ stui:SetCore("SendNotification", {
     Title = "Auto Fishing",
     Text = "Auto Holding: ON",
     Duration = 1.25
-})
+}) task.wait(120)
+plr:Kick("Disconnected...")
