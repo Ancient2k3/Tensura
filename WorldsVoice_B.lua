@@ -91,7 +91,10 @@ local script_data = {
     [5370307676] = "https://raw.githubusercontent.com/Ancient2k3/Tensura/refs/heads/place/Psychics_Power_Tycoons.lua",
     
     -- Gear Slap Tower --
-    [8365871374] = "https://raw.githubusercontent.com/Ancient2k3/Tensura/refs/heads/place/GearSlapTower.lua"
+    [8365871374] = "https://raw.githubusercontent.com/Ancient2k3/Tensura/refs/heads/place/GearSlapTower.lua",
+
+    -- Fishing Game --
+    [98502499119821] = "https://raw.githubusercontent.com/Ancient2k3/Tensura/refs/heads/place/FishingGame.lua"
 }
 
 shared.access = "no"
@@ -111,7 +114,7 @@ loading_script(game.GameId)
 
 local music_start = workspace.HHxScripts.Assets.Audios[valid_songs[math.random(1, #valid_songs)]]
 music_start.Volume = 1.75
---music_start:Play()
+music_start:Play()
 print("[Played: " .. music_start.Name:upper() .. ".]")
 
 local uh_game = tostring(game.GameId)
