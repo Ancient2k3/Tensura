@@ -94,7 +94,7 @@ local script_data = {
     [8365871374] = "https://raw.githubusercontent.com/Ancient2k3/Tensura/refs/heads/place/GearSlapTower.lua",
 
     -- Fishing Game --
-    [98502499119821] = "https://raw.githubusercontent.com/Ancient2k3/Tensura/refs/heads/place/FishingGame.lua"
+    [8342498724] = "https://raw.githubusercontent.com/Ancient2k3/Tensura/refs/heads/place/FishingGame.lua"
 }
 
 shared.access = "no"
